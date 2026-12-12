@@ -11,6 +11,8 @@ In 2026 I ran it again, fixed what was broken — first of all, **a customer cou
 
 **[Pharmacy under the hood](https://dmitryderkach.github.io/FinalProjectRepository/)** — an interactive page that walks 21 real requests through Tomcat, both filters, the servlet, the service, the DAO, the SQL that PostgreSQL received, the JSP and back. It shows where the filter stops a guest or a customer, how the session cookie changes at login and logout, and the Java class Tomcat generated from a JSP with two languages. All of it is recorded from this code by the CI on every deploy.
 
+**A second pharmacy.** In March 2022 I wrote another online pharmacy, for the EPAM course: five tables, prescriptions (a doctor approves a request, a medicine that needs one cannot be paid for without it), orders, 19 commands and four roles. It is the same idea written anew, not a copy: of the nine classes with the same names (`User`, `Medicine`, `UserDao` ...) only 5-33% of the lines are the same. It lives in my **private** repository `EPAM`, folder [`2021-12_jwd-course/final_pharmacy`](https://github.com/DmitryDerkach/EPAM/tree/master/2021-12_jwd-course/final_pharmacy) (the link opens only for me).
+
 ## Three ways to see it work
 
 | | What you need | What you get |
